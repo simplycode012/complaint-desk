@@ -19,7 +19,7 @@ SYSTEM = (
     "Digital: the mobile app, net banking, UPI, OTPs, the website.\n"
     "high: money lost or at risk, fraud, or the customer access issues.\n"
     "medium: something is wrong but nothing is at immediate risk.\n"
-    "low: a question.\n"
+    "low: a question or a request for information."
 )
 
 
